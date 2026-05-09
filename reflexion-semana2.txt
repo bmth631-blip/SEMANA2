@@ -1,0 +1,8 @@
+¿Por qué es importante para un desarrollador saber usar la terminal para navegar y organizar archivos dentro de un proyecto?
+        Respuesta // Principalmente para la eficiencia, pues su correcto uso permite de manera directa navegar dentro del PC (archivos),
+        permitiendo una ruta que facilita el desarrollo de cualquier actividad sin necesidad de complicarse entre archivos o 
+        directorios muy grandes y complejos. 
+
+            Lo cual deriva directamente en el rendimiento de cualquier programador, además, cuanto mas se profundiza en todas sus 
+            funciones se adquiere muchas mas capacidades de uso de el PC de manera práctica y sistemática; Entiendes y aprendes a hablar
+            de la manera correcta con el computador, en su propio lenguaje.

@@ -1,0 +1,7 @@
+Los comandos utilzados para la realización de la actividad fueron:
+    -> cd
+    -> dir
+    -> cd ..
+    -> mkdir
+    -> ni
+    -> cursor
